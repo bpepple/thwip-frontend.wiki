@@ -1,1 +1,16 @@
-Welcome to the thwip-frontend wiki!
+## Welcome to the Thwip-Frontend wiki!
+### Goals
+* Create a Frontend to [Thwip](https://github.com/bpepple/thwip) that allows the user to read his collection of comic archives.
+* Make it easy to search for a series or issue.
+* Make it easy for the user to know which issues's they have read, and the progress they have made on partially read issues.
+* Take advantage of current web technologies.
+
+### Installation
+* Thwip-Frontend is currently under heavy development so it's not recommended to install in production, but if you want to hack on the project you can find installation instructions [[here|Development-Installation]].
+
+### Screenshots
+#### Series List
+![Series List](https://github.com/bpepple/thwip-frontend/blob/master/screenshots/thwip-series.jpg)
+#### Issues List with detail modal
+![Issues List](https://github.com/bpepple/thwip-frontend/blob/master/screenshots/thwip-issues-detail.jpg)
+
