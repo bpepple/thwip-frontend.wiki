@@ -13,4 +13,6 @@
 ![Series List](https://github.com/bpepple/thwip-frontend/blob/master/screenshots/thwip-series.jpg)
 #### Issues List with detail modal
 ![Issues List](https://github.com/bpepple/thwip-frontend/blob/master/screenshots/thwip-issues-detail.jpg)
+#### Comic Reader
+![Comic Reader](https://github.com/bpepple/thwip-frontend/blob/master/screenshots/thwip-reader.jpg)
 
