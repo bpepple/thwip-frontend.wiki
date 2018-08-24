@@ -5,6 +5,9 @@
 * Make it easy for the user to know which issues's they have read, and the progress they have made on partially read issues.
 * Take advantage of current web technologies.
 
+### Roadmap
+* Coming soon...
+
 ### Installation
 * Thwip-Frontend is currently under heavy development so it's not recommended to install in production, but if you want to hack on the project you can find installation instructions [[here|Development-Installation]].
 
