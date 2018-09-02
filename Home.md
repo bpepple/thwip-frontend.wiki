@@ -8,6 +8,7 @@
 ### Roadmap
 * Add support for refreshing json web tokens (jwt). Right now the tokens don't expire so obviously, Thwip isn't ready for production on the web, but should be fine for a local network. Eventually, I'll get around to adding this, but if someone wants to work on it sooner here's some documentation on refreshing tokens: [Django REST framework JWT](https://getblimp.github.io/django-rest-framework-jwt/#refresh-token)
 * Once the base features are done, begin the refactoring to reduce payload size.
+* Look into using lazy loading (or similar solution) when opening an issue to read (mainly for large comic archives like the [Walter Simonson's Star Slammers Collection](https://www.comixology.com/Star-Slammers-The-Complete-Collection-by-Walter-Simonson/digital-comic/235882))
 
 ### Installation
 * Thwip-Frontend is currently under heavy development so it's not recommended to install in production, but if you want to hack on the project you can find installation instructions [[here|Development-Installation]].
